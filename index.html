@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta de Natal</title>
+
+<style>
+body{
+  margin:0;
+  padding:0;
+  background: linear-gradient(180deg,#0f3d2e,#14532d);
+  font-family: Georgia, serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+}
+
+.envelope{
+  width:90%;
+  max-width:360px;
+  cursor:pointer;
+  perspective:1000px;
+}
+
+.card{
+  background:#fef3c7;
+  border-radius:16px;
+  box-shadow:0 15px 40px rgba(0,0,0,.3);
+  overflow:hidden;
+  transition:transform .8s;
+}
+
+.front{
+  padding:30px 20px;
+  text-align:center;
+}
+
+.front h1{
+  margin:0;
+  color:#14532d;
+  font-size:24px;
+}
+
+.front p{
+  margin-top:10px;
+  font-size:14px;
+  color:#374151;
+}
+
+.back{
+  background:#ffffff;
+  padding:24px;
+  display:none;
+  animation:fadeIn .6s ease;
+}
+
+.back p{
+  color:#1f2937;
+  line-height:1.7;
+  font-size:15px;
+}
+
+.placeholder{
+  opacity:.6;
+  font-style:italic;
+}
+
+.open .front{
+  display:none;
+}
+
+.open .back{
+  display:block;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(10px);}
+  to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="envelope" onclick="this.classList.toggle('open')">
+  <div class="card">
+
+    <div class="front">
+      <h1>🎄 Carta de Natal</h1>
+      <p>toque para abrir</p>
+    </div>
+
+    <div class="back">
+      <p class="placeholder">
+        <p>
+Querido anjinho,<br><br>
+
+Quero que você saiba que eu te amo muito.<br>
+Eu não esperava nada deste fim de ano,<br>
+mas agora, com você, eu estou feliz.<br><br>
+
+Só quero que saiba uma coisa simples e verdadeira:<br>
+você é único.<br>
+E me faz estar  feliz.
+</p>
+
+        </p>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
